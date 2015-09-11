@@ -1,9 +1,9 @@
 # 1.0 - O Projeto Quetzal: Um projeto integrador
 ### 1.1 - Objetivo do Projeto:
-O Projeto Quetzal tem como alvo a gerência de pessoas e de atividades da Empresa Júnior de Software, a InSoft. Para tornar o gerenciamento mais efetivo e agradável, serão utilizadas técnicas de Gamification, ou gamificação, em português.
+O Projeto Quetzal tem como alvo a gerência de pessoas e de atividades da Empresa Júnior de Software, a InSoft. Para tornar o gerenciamento mais efetivo e agradável, serão utilizadas técnicas de _Gamification_, ou gamificação, em português.
 
 ### 1.2 - Descrição do projeto
-A ideia do projeto é desenvolver um sistema web tendo a InSoft como cliente. O sistema web utilizará técnicas de Gamification para atribuir pontuações para os membros da empresa de acordo com o desempenho de cada um dentro da empresa. As técnicas de Gamification estão sendo lecionadas na disciplina de Seminários de Software, atualmente. A disciplina requer um projeto de Gamification de um processo ou empresa para aprovação parcial. 
+A ideia do projeto é desenvolver um sistema web tendo a InSoft como cliente. O sistema web utilizará técnicas de _Gamification_ para atribuir pontuações para os membros da empresa de acordo com o desempenho de cada um dentro da empresa. As técnicas de _Gamification_ estão sendo lecionadas na disciplina de Seminários de Software, atualmente. A disciplina requer um projeto de _Gamification_ de um processo ou empresa para aprovação parcial. 
 > Gamification é a arte de utilizar-se de técnicas de jogos e game design para incentivar o aumento da produção em contextos como empresas, escolas, etc.
 
 Para aplicar as técnicas de gamification na empresa, será utilizada a ferramenta Funifier(1), ferramenta para elaboração de projetos de gamification que possui integração com plataformas web e mobile. No entanto, a gestão de pessoas não se mostra muito eficaz na ferramenta de desenvolvimento de gamification, pois não é possível gerenciar os membros conforme a empresa deseja. Para garantir esse gerenciamento, será desenvolvido um sistema web com integração com o Funifier para garantir a gerência dos membros e os projetos e atividades que os mesmos estão inseridos, onde cada tipo de usuário terá acesso á funcionalidades diferentes dentro do sistema.
