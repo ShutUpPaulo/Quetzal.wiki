@@ -9,3 +9,5 @@
 # 1 - Introdução
 
 Esse documento tem por objetivo apresentar o contexto do projeto de forma mais detalhada, abordando pontos mais profundos do projeto em questão.
+
+## 1.1 - Visão Geral
