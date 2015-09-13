@@ -13,7 +13,7 @@ Esse documento tem por objetivo apresentar o contexto do projeto de forma mais d
 
 ## 2 - Estabelecimento do Produto
 
-## 2.1 - Descrição do problema
+### 2.1 - Descrição do problema
 
 ### 2.2 - Diagrama de causa-efeito
 
