@@ -1,8 +1,8 @@
-# 1.0 - O Projeto Quetzal: Um projeto integrador
-### 1.1 - Objetivo do Projeto:
+## O Projeto Quetzal: Um projeto integrador
+### Objetivo do Projeto:
 O Projeto Quetzal tem como alvo a gerência de pessoas e de atividades da Empresa Júnior de Software, a InSoft. Para tornar o gerenciamento mais efetivo e agradável, serão utilizadas técnicas de _Gamification_, ou gamificação, em português.
 
-### 1.2 - Descrição do projeto
+### Descrição do projeto
 A ideia do projeto é desenvolver um sistema web tendo a InSoft como cliente. O sistema web utilizará técnicas de _Gamification_ para atribuir pontuações para os membros da empresa de acordo com o desempenho de cada um dentro da empresa. As técnicas de _Gamification_ estão sendo lecionadas na disciplina de Seminários de Software, atualmente. A disciplina requer um projeto de _gamification_ de um processo ou empresa para aprovação parcial. 
 > _Gamification_ é a arte de utilizar-se de técnicas de jogos e game design para incentivar o aumento da produção em contextos como empresas, escolas, etc.
 
