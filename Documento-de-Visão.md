@@ -4,7 +4,7 @@
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
 | 11/09/2015| 0.1| Criação do Documento| Paulo Markes|
-| 11/09/2015| 0.2| Criação do esqueleto do documento| Paulo Markes|
+| 13/09/2015| 0.2| Criação do esqueleto do documento| Paulo Markes|
 
 ***
 ## 1 - Introdução
