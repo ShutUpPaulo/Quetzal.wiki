@@ -83,7 +83,7 @@ Essa seção apresenta quem são os _stakeholders_ do projeto, os tipos de usuá
 Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, isso é, todos os envolvidos no projeto, mas não são necessariamente usuários finais. 
 
 | Responsabilidades| Descrição| Nome|
-|:-------:|:-------------------:|:-------:|
+|:-------:|:-----------------------------:|:---------------:|
 | Gerente de Configuração | Responsável por estabelecer como será a manutenção dos itens de configuração do projeto | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
 | Desenvolvedor | Quem irá desenvolver e testar o sistema proposto de acordo com as regras pré definidas | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
 | Gerente de projeto | Responsável por gerenciar a equipe, analisa a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_ | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
