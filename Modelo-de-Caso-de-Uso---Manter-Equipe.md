@@ -5,7 +5,6 @@
 |:---:|:-----:|:--------:|:----:|
 | 13/09/2015| 0.1| Criação do Documento| João Guilherme|
 
-##1. Detalhamento do caso de uso 01 - Montar Equipe
 **Descrição:**
 
 Esse caso de uso permite ao Gerente de projetos montar uma equipe para seu projeto.
