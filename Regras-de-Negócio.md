@@ -7,5 +7,5 @@
 
 Documento contendo as regras de negócios levantas.
 
-| ID| Regra de Negócio| 
-|:-:|:---------------:|
+| ID| Regra de Negócio                           | 
+|:-:|:------------------------------------------:|
