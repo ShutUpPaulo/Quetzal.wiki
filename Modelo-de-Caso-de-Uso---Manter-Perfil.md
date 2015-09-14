@@ -34,7 +34,9 @@ Não há pré-condições para realizar este caso de uso.
 4. O fluxo de exceção é encerrado.
 	
 **Mensagens**
+ 
 **MSG01** - "Perfil criado. Entre no e-mail informado para confirmar seu cadastro."
+
 **MSG02** - "Todos os campos devem ser preenchidos."
 
 **Pós-condições:**
