@@ -84,7 +84,10 @@ Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, 
 
 | Responsabilidades| Descrição| Nome|
 |:-------:|:-------------------:|:-------:|
-| Gerente de Configuração || Responsável por estabelecer como será a configuração| 
+| Gerente de Configuração | Responsável por estabelecer como será a manutenção dos itens de configuração do projeto | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
+| Desenvolvedor | Quem irá desenvolver e testar o sistema proposto de acordo com as regras pré definidas | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
+| Gerente de projeto | Responsável por gerenciar a equipe, analisa a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_ | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
+| Avaliadora | Irá avaliar os artefatos produzidos durante o projeto, e dando um feedback para os desenvolvedores e o gerente, auxiliando na qualidade dos artefatos gerados futuramente | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
 Tabela 4 - Descrição dos _Stakeholders_
 
 ### 3.2 - Descrição dos usuários
