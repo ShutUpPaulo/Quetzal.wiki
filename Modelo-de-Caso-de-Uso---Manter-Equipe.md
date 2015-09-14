@@ -1,11 +1,11 @@
-#Especificação de caso de uso - Manter equipe
+#Especificação de caso de uso - Montar equipe
 
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
 | 13/09/2015| 0.1| Criação do Documento| João Guilherme|
 
-##1. Detalhamento do caso de uso 01 - Manter Equipe
+##1. Detalhamento do caso de uso 01 - Montar Equipe
 **Descrição:**
 
 Esse caso de uso permite ao Gerente de projetos montar uma equipe para seu projeto.
@@ -26,7 +26,7 @@ Para realizar esse caso de uso o usuário deve ter aceito o papel de gerente de 
 4. O usuário seleciona os membros para projeto.**[FE1]**
 5. O sistema adiciona os membros escolhidos na lista de membros do projeto e remove os mesmos da lista de membros da empresa.
 6. O usuário aciona a opção salvar.**[RN01]**
-7. O sistema salva a equipe apresenta a mensagem de confirmação.**[MSG01]**
+7. O sistema salva a equipe e apresenta a mensagem de confirmação.**[MSG01]**
 8. O sistema retorna para a página do projeto.
 9. O caso de uso é encerrado.
 
