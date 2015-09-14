@@ -14,6 +14,7 @@
 ## 3 - Descrição dos Casos de Uso
 * [Especificação de caso de uso - Manter Perfil]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Modelo-de-Caso-de-Uso/---Manter-Equipe)
+
 ## 4 - Descrição dos Atores
 
 ## 5 - Referências
