@@ -17,7 +17,7 @@ Membro da empresa.
 
 O usuário deve estar logado no sistema.
 
-**Fluxo Principal - Criar perfil:**
+**Fluxo Principal - Editar perfil:**
 
 1. O usuário seleciona a opção para editar perfil.
 2. O sistema apresenta o formulário para edição de perfil.
