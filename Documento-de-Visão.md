@@ -9,11 +9,31 @@
 ***
 ## 1 - Introdução
 
-Esse documento tem por objetivo apresentar o contexto do projeto de forma mais detalhada, abordando pontos mais profundos do projeto em questão.
+Esse documento tem por objetivo apresentar o contexto de forma mais detalhada, abordando pontos mais específicos do projeto em questão. Entre esses pontos, estão as necessidades, características e requisitos funcionais do projeto, além de apresentar a descrição de todos os envolvidos com o projeto suas principais necessidades.
 
 ## 2 - Estabelecimento do Produto
 
+
 ### 2.1 - Descrição do problema
+<table>
+  <tr>
+    <td>O problema:</td>
+    <td>Dificuldade na gestão de pessoas, equipes e projetos por parte da InSoft.</td>
+  </tr>
+  <tr>
+    <td>Afeta:</td>
+    <td>Gerentes de projetos e afeta ainda as Diretorias de: Projetos, de Desenvolvimento e de Gestão de Pessoas.</td>
+  </tr>
+  <tr>
+    <td>Cujo impacto é:</td>
+    <td> Dificuldade na formação de equipes para projetos, dificuldade na análise do desempenho de cada membro e dificuldade de alinhamento entre as diretorias mencionadas.</td>
+  </tr>
+  <tr>
+    <td>Uma solução bem sucedida seria:</td>
+    <td>Um sistema que permita controlar os dados dos membros, a adição desses membros em projetos, o controle das equipes que estão envolvidas com projetos e permita ainda a gerência das atividades realizadas pelos membros para poder atribuir pontuações á eles que auxiliarão na análise do desempenho de todos os membros da empresa.</td>
+  </tr>
+</table>
+Tabela 1 - Framework de descrição de problemas
 
 ### 2.2 - Diagrama de causa-efeito
 
