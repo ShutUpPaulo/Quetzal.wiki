@@ -42,6 +42,7 @@ Tabela 2 - Framework de descrição de problemas
 
 ### 2.2 - Diagrama de causa-efeito
 
+![Fishbone do Projeto Quetzal](https://drive.google.com/drive/folders/0B_0uakow6CjuUExDNlhieGFJS1U)
 ### 2.3 - Sentença de posição do produto
 
 Nesse item é apresentado o objetivo principal e a importância do projeto para os seus usuários, bem como uma comparação com uma outra ferramenta que pode ser uma concorrente em alguns dos aspectos abordados pelo sistema aqui proposto.
