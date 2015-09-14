@@ -12,6 +12,7 @@
 ## 2 - Diagrama de Caso de Uso
 
 ## 3 - Descrição dos Casos de Uso
+
 * [Especificação de caso de uso - Manter Equipe
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Modelo-de-Caso-de-Uso---Manter-Equipe)
 
