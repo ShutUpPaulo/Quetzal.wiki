@@ -5,7 +5,6 @@
 |:---:|:-----:|:--------:|:----:|
 | 13/09/2015| 0.1| Criação do Documento| João Guilherme|
 
-##1. Detalhamento do caso de uso 01 - Editar Perfil
 **Descrição:**
 
 Esse caso de uso permite um membro da empresa editar seu perfil.
