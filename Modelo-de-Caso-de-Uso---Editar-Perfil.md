@@ -21,7 +21,7 @@ O usuário deve estar logado no sistema.
 
 1. O usuário seleciona a opção para editar perfil.
 2. O sistema apresenta o formulário para edição de perfil.
-3. O usuário edita seu formulário e aciona a opção salvar.**[FE1]**
+3. O usuário edita seu formulário e aciona a opção salvar.**[FE1]****[RN03]**
 4. O sistema salva o perfil e apresenta a mensagem de confirmação **[MSG01]**.
 5. O caso de uso é encerrado.
 
