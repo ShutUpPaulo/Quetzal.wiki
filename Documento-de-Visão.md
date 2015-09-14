@@ -44,35 +44,48 @@ Tabela 2 - Framework de descrição de problemas
 
 ### 2.3 - Sentença de posição do produto
 
+Nesse item é apresentado o objetivo principal e a importância do projeto para os seus usuários, bem como uma comparação com uma outra ferramenta que pode ser uma concorrente em alguns dos aspectos abordados pelo sistema aqui proposto.
+
 <table>
   <tr>
     <td>Para</td>
-    <td> </td>
+    <td> Membros da InSoft</td>
   </tr>
   <tr>
     <td> Que</td>
-    <td> </td>
+    <td> Desejam se informar sobre os projetos em que estão envolvidos e precisam ser gerenciados </td>
   </tr>
   <tr>
     <td> O (nome do produto) </td>
-    <td> </td>
+    <td> Projeto Quetzal</td>
   </tr>
   <tr>
     <td> Que </td>
-    <td> </td>
+    <td> auxilia no controle das equipes e dos membros individualmente </td>
   </tr>
   <tr>
-    <td> Ao contrário de </td>
-    <td> </td>
+    <td> Ao contrário do </td>
+    <td> Trello </td>
   </tr>
   <tr>
     <td> O nosso produto </td>
-    <td> </td>
+    <td> Gerencia não apenas os projetos e equipes, mas também os membros e seu desempenho na empresa </td>
   </tr>
 </table>
+Tabela 3 - Sentença de Posição do Produto
+
 ## 3 - Descrição dos Envolvidos e Usuários
 
+Essa seção apresenta quem são os _stakeholders_ do projeto, os tipos de usuários e as características e necessidades de ambos.
+
 ### 3.1 - Descrição dos _Stakeholders_
+
+Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, isso é, todos os envolvidos no projeto, mas não são necessariamente usuários finais. 
+
+| Responsabilidades| Descrição| Nome|
+|:-------:|:-------------------:|:-------:|
+| Gerente de Configuração || Responsável por estabelecer como será a configuração| 
+Tabela 4 - Descrição dos _Stakeholders_
 
 ### 3.2 - Descrição dos usuários
 
