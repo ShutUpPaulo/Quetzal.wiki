@@ -58,7 +58,9 @@ Para realizar esse caso de uso o usuário deve ter aceito o papel de gerente de 
 **Mensagens**
 
 **MSG01** - "Sua equipe foi criada."
+
 **MSG02** - "Sua equipe foi alterada."
+
 **MSG03** - "A equipe deve possuir ao menos um membro da empresa."
 
 
