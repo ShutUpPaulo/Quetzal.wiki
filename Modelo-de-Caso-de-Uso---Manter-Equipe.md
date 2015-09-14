@@ -21,18 +21,18 @@ Para realizar esse caso de uso o usuário deve ter aceito o papel de gerente de 
 
 1. O usuário seleciona o projeto o qual está como gerente.
 2. O usuário seleciona a opção criar equipe.**[FA1]**
-3. O sistema apresenta uma lista com os membros da empresa e suas respectivas características.
-4. O usuário seleciona os membros para projeto.**[FE1]****[RN02]**
+3. O sistema apresenta uma lista com os membros da empresa e suas respectivas características.**[RN03]**
+4. O usuário seleciona os membros para projeto.**[FE1]****[RN02]****[RN07]****[RN08]**
 5. O usuário aciona a opção salvar.**[RN01]**
 6. O sistema salva a equipe e apresenta a mensagem de confirmação **[MSG01]**.
-7. O sistema retorna para a página do projeto.
+7. O sistema retorna para a página do projeto.**[RN06]**
 8. O caso de uso é encerrado.
 
 **Fluxo Alternativo 1(FA1) - Alterar equipe :**
 
 1. O usuário seleciona a opção editar equipe.
-2. O sistema apresenta a lista de membros da empresa e a lista com os membros da equipe do projeto.
-3. O usuário remove ou adiciona membros da equipe do projeto.**[FE2]****[RN02]**
+2. O sistema apresenta a lista de membros da empresa e a lista com os membros da equipe do projeto.**[RN03]**
+3. O usuário remove ou adiciona membros da equipe do projeto.**[FE2]****[RN02]****[RN07]****[RN08]**
 4. O usuário aciona a opção salvar.**[RN01]**
 5. O sistema salva a lista apresenta a mensagem de confirmação **[MSG02]**.
 6. O sistema retorna para a página do projeto.
