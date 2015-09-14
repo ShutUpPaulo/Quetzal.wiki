@@ -8,7 +8,7 @@
 ##1. Detalhamento do caso de uso 01 - Criar Perfil
 **Descrição:**
 
-Esse caso de uso permite ao Gerente de projetos montar uma equipe para seu projeto.
+Esse caso de uso permite um membro da empresa criar seu perfil para login.
 	
 **Ator Principal:**
 
