@@ -1,6 +1,6 @@
 Operação: cadastrarPerfil()
 
-Referências cruzadas: Caso de Uso "Cadastrar Perfil"
+Referências cruzadas: Caso de Uso "Cadastrar Perfil"; **RN03**
 
 Pré-condições: Não se aplica.
 
