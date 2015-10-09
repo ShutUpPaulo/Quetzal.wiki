@@ -1,3 +1,8 @@
+##Histórico de Versão
+| Data| Versão| Descrição| Autor|
+|:---:|:-----:|:--------:|:----:|
+| 08/10/2015| 0.1| Criação do Documento| João Guilherme|
+
 Operação: excluirPerfil()
 
 Referências cruzadas: Caso de Uso "Excluir Perfil"; **RN04**
